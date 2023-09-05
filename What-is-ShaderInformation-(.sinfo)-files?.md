@@ -10,4 +10,5 @@ It's like a simple header file, it allows you to define what the InputLayout wil
 `ShaderType = Vertex`\
 `InputLayout = VertexPNT`\
 `EntryPoint = vsmain`\
-`HLSLFile = MyCoolVertexShader.hlsl`
+`HLSLFile = MyCoolVertexShader.hlsl`\
+`CSOName= MyCoolVertexShader.cso`
